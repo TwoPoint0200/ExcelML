@@ -1,0 +1,4 @@
+xlwings>=0.37.5
+numpy
+pillow
+openpyxl
